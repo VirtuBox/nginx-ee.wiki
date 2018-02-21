@@ -27,7 +27,7 @@ pagespeed StatisticsLogging on;
 pagespeed LogDir /var/log/pagespeed;
 ```
 ## vhost rules
-The second one is /etc/nginx/common/pagespeed-vhost.conf
+The second one is `/etc/nginx/common/pagespeed-vhost.conf`. Just add `include common/pagespeed-vhost.conf;` in your vhost to enable pagespeed rules listed below
 ```
 # enable pagespeed
 pagespeed on;
