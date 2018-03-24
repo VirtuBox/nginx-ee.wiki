@@ -1,10 +1,21 @@
 ### Webp support 
 
-Add the file webp.conf in /etc/nginx/conf.d folder :
+To support Webp with Nginx, and display automatically webp images with compatible web browser, it require to use the map directive in the global nginx configuration with a location directive in each vhost.
+
+Map directive to add in `/etc/nginx/conf.d` is : 
+```
+map $http_accept $webp_suffix {
+   default "";
+   "~*webp" ".webp";
+}
+```
+You can download it directly with the following command :  
 ```
 wget -O /etc/nginx/conf.d/webp.conf https://raw.githubusercontent.com/VirtuBox/nginx-ee/master/etc/nginx/conf.d/webp.conf
 ```
-Then add a file wepb-enabled.conf in your website nginx configuration folder /var/www/yoursite.tld/conf/nginx/ with the following content :
+-----
+
+Then, you have to add the following configuration in each nginx vhosts.
 ```
 location ~* ^/wp-content/.+\.(png|jpg)$ {
   add_header Vary Accept;
@@ -15,6 +26,8 @@ location ~* ^/wp-content/.+\.(png|jpg)$ {
   try_files $uri$webp_suffix $uri =404;
 }
 ```
-Check if there are no error with `nginx -t` and reload nginx with `service nginx reload`
+With EasyEngine, you can directly add it in `/etc/nginx/common/wpcommon.conf` and `/etc/nginx/common/wpcommon-php7.conf` to enable webp support for all wordpress websites 
+
+Check if there are errors with `nginx -t` before reloading nginx with `service nginx reload`
 
 -----
