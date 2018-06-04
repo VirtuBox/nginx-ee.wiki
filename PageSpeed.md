@@ -18,8 +18,14 @@ pagespeed XHeaderValue "ngx_pagespeed";
 
 # cache path
 pagespeed FileCachePath /var/ngx_pagespeed_cache;
-# cache with memcached 
-#pagespeed MemcachedServers "127.0.0.1:11211";
+# cache with redis
+pagespeed RedisServer "127.0.0.1:6379";
+pagespeed RedisDatabaseIndex 2;
+
+# Purge nginx pagespeed cache
+# https://developers.google.com/speed/pagespeed/module/system#flush_cache
+pagespeed EnableCachePurge on;
+pagespeed PurgeMethod PURGE;
 
 # statistics and logs
 pagespeed Statistics on;
@@ -52,11 +58,6 @@ pagespeed EnableFilters rewrite_images;
 # inline_google_font_css
 # https://developers.google.com/speed/pagespeed/module/filter-css-inline-google-fonts
 pagespeed EnableFilters inline_google_font_css;
-
-# Purge nginx pagespeed cache
-# https://developers.google.com/speed/pagespeed/module/system#flush_cache
-pagespeed EnableCachePurge on;
-pagespeed PurgeMethod PURGE;
 
 # Additional settings
 pagespeed PreserveUrlRelativity on;
