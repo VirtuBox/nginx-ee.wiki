@@ -1,4 +1,4 @@
-# [Wiki Home](https://github.com/VirtuBox/nginx-ee/wiki)
+[Home](https://github.com/VirtuBox/nginx-ee/wiki)
 ---
 ## Nginx configuration
 * [Webp Support](https://github.com/VirtuBox/nginx-ee/wiki/Webp-Support)
