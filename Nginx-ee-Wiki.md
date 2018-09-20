@@ -1,5 +1,3 @@
-Nginx-ee Wiki : 
-
 ## Nginx Configuration : 
 
 * [WebP Support](https://github.com/VirtuBox/nginx-ee/wiki/Webp-Support)
