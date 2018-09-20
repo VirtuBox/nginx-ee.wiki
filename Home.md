@@ -1,10 +1,10 @@
 Nginx-ee Wiki : 
 
-## EasyEngine : 
+## Nginx Configuration : 
 
 * [WebP Support](https://github.com/VirtuBox/nginx-ee/wiki/Webp-Support)
 * [Pagespeed Configuration](https://github.com/VirtuBox/nginx-ee/wiki/PageSpeed)
 
-## Plesk : 
-* [Nginx VTS configuration](#)
+## Plesk Configuration : 
+* [Nginx VTS configuration](https://github.com/VirtuBox/nginx-ee/wiki/Nginx-VTS-Configuration-on-Plesk-Onyx)
 
