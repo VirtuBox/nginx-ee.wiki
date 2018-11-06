@@ -45,6 +45,8 @@ location /vts_status {
 	# Allowed IP Address List
 	allow 127.0.0.1;
 	deny all;
+        access_log off;
+        log_not_found off;
 }
 ```
 Apply the configuration. Then you will be able to access to Nginx VTS dashboard by browsing http://yourdomain.tld/vts_status. You will have to enter your login/password previously set inside the htpasswd.
