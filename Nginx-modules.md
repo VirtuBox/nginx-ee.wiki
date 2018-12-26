@@ -1,3 +1,11 @@
+
+## Update in progress 
+This page will be updated as soon as possible with more informations, and better examples to explain how to customize nginx compilation with nginx-ee
+
+
+***
+
+
 You can choose Nginx built-in and third-party modules you want to compile with Nginx-ee.
 To do so, you can override the list of modules compiled by Nginx-ee by exporting the variable **OVERRIDE_NGINX_MODULES** before launching the script.
 
