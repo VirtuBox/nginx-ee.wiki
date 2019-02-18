@@ -1,4 +1,4 @@
-## Troubleshooting
+## Nginx TLS configuration
 
 TLS v1.3 do not work or browser show error message `ERR_SSL_VERSION_OR_CIPHER_MISMATCH` :
 
