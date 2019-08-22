@@ -43,7 +43,7 @@ export OVERRIDE_NGINX_MODULES="--without-http_uwsgi_module \
 
 
 # compile nginx-ee with the modules previously selected
-bash <(wget -O - https://raw.githubusercontent.com/VirtuBox/nginx-ee/master/nginx-build.sh)
+bash <(wget -O - vtb.cx/nginx-ee || curl -sL vtb.cx/nginx-ee)
 ```
 
 #### Override list of third-party modules built by default with nginx-ee
@@ -85,5 +85,5 @@ export OVERRIDE_NGINX_ADDITIONAL_MODULES="--add-module=/usr/local/src/ngx_http_s
     --add-module=/usr/local/src/mod_zip" # add mod_zip module at the end of the list
 
 # compile nginx-ee with the modules previously selected
-bash <(wget -O - https://raw.githubusercontent.com/VirtuBox/nginx-ee/master/nginx-build.sh)
+bash <(wget -O - vtb.cx/nginx-ee || curl -sL vtb.cx/nginx-ee)
 ```
